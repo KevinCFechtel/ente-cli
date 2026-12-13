@@ -38,7 +38,7 @@ RUN set -eu; \
     printf 'Ente Rust CLI %s, built from unmodified source with generic CPU flags\nLicense: AGPL-3.0\nSource: https://github.com/ente/ente/tree/%s\nSource archive: https://github.com/ente/ente/archive/%s.tar.gz\nBuild instructions: Dockerfile in the container source repository (org.opencontainers.image.source label)\n' \
       "$ENTE_CLI_VERSION" "$revision" "$revision" > /out/licenses/NOTICE
 
-FROM alpine:3.24
+FROM alpine:3.25
 ARG ENTE_CLI_VERSION
 LABEL org.opencontainers.image.title="Ente CLI (Rust)" \
       org.opencontainers.image.description="Unofficial Ente Rust CLI built from source for generic CPUs" \
